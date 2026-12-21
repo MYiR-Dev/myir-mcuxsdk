@@ -1,0 +1,69 @@
+menuconfig MCUX_COMPONENT_middleware.voice_spot
+    bool "VoiceSpot"
+    default n
+    help
+        This option will enable VoiceSpot middleware component
+
+
+if MCUX_COMPONENT_middleware.voice_spot
+    config MCUX_COMPONENT_middleware.voice_spot.model
+        bool "Component middleware.voice_spot.model"
+        default n
+    
+    config MCUX_COMPONENT_middleware.voice_spot.hifi4
+        bool "Component middleware.voice_spot.hifi4"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        select MCUX_COMPONENT_middleware.naturedsp.naturedsp_hifi4
+        depends on MCUX_HW_BOARD_evkmimxrt685 || MCUX_HW_BOARD_mimxrt685audevk
+    
+    config MCUX_COMPONENT_middleware.voice_spot.fusionf1
+        bool "Component middleware.voice_spot.fusionf1"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        select MCUX_COMPONENT_middleware.naturedsp.naturedsp_fusionf1
+        depends on MCUX_HW_BOARD_evkmimxrt595
+    
+    config MCUX_COMPONENT_middleware.voice_spot.cm7_RT106x
+        bool "Component middleware.voice_spot.cm7_RT106x"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        depends on MCUX_HW_BOARD_evkmimxrt1040 || MCUX_HW_BOARD_evkmimxrt1060 || MCUX_HW_BOARD_evkbmimxrt1060 || MCUX_HW_BOARD_evkmimxrt1064 || MCUX_HW_BOARD_evkmimxrt1160
+    
+    config MCUX_COMPONENT_middleware.voice_spot.cm7_RT1170
+        bool "Component middleware.voice_spot.cm7_RT1170"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        depends on MCUX_HW_BOARD_evkmimxrt1170 || MCUX_HW_BOARD_evkbmimxrt1170
+    
+    config MCUX_COMPONENT_middleware.voice_spot.cm4_iMX8MM
+        bool "Component middleware.voice_spot.cm4_iMX8MM"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        depends on MCUX_HW_BOARD_evkmimx8mm
+    
+    config MCUX_COMPONENT_middleware.voice_spot.cm7_iMX8MP
+        bool "Component middleware.voice_spot.cm7_iMX8MP"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        depends on MCUX_HW_BOARD_evkmimx8mp
+    
+    config MCUX_COMPONENT_middleware.voice_spot.cm7_iMX95
+        bool "Component middleware.voice_spot.cm7_iMX95"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        depends on MCUX_HW_BOARD_imx95lpd5evk19 || MCUX_HW_BOARD_imx95lp4xevk15
+    
+    config MCUX_COMPONENT_middleware.voice_spot.cm33
+        bool "Component middleware.voice_spot.cm33"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        depends on MCUX_HW_BOARD_evkmimx8ulp || MCUX_HW_BOARD_mcimx93autoevk || MCUX_HW_BOARD_mcimx93evk || MCUX_HW_BOARD_mcimx93qsb
+    
+    config MCUX_COMPONENT_middleware.voice_spot.fusionf1_imx8ULP
+        bool "Component middleware.voice_spot.fusionf1_imx8ULP"
+        default n
+        select MCUX_COMPONENT_middleware.voice_spot.model
+        select MCUX_COMPONENT_middleware.cadence.naturedsp_fusionf1
+        depends on MCUX_HW_BOARD_evkmimx8ulp
+endif

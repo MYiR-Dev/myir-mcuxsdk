@@ -1,0 +1,59 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2025-09-29T07:59:55Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.20"
+  },
+  "name": "llhttp-v25.12.00-pvw1",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/03e15c68-eff5-4bf1-ad3a-7323a73e721f",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-03e15c68-eff5-4bf1-ad3a-7323a73e721f",
+      "name": "llhttp",
+      "versionInfo": "v25.12.00-pvw1",
+      "licenseConcluded": "(MIT)",
+      "licenseDeclared": "(MIT)",
+      "downloadLocation": "https://github.com/nxp-mcuxpresso/llhttp",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-88ebc889-4997-4a5e-9b56-30c399187aca",
+      "name": "nodejs/llhttp",
+      "versionInfo": "6.0.9",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "homepage": "https://github.com/nodejs/llhttp",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: nodejs/llhttp",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:llhttp:llhttp:6.0.9:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-03e15c68-eff5-4bf1-ad3a-7323a73e721f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-03e15c68-eff5-4bf1-ad3a-7323a73e721f",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-88ebc889-4997-4a5e-9b56-30c399187aca"
+    }
+  ]
+}

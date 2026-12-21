@@ -1,0 +1,52 @@
+File TA_warnings.txt already exists. It will be overwritten.
+Log file TA_warnings.txt opened for writing.
+File TA_lists.txt already exists. It will be overwritten.
+Log file TA_lists.txt opened for writing.
+File TA_licenses.txt already exists. It will be overwritten.
+Log file TA_licenses.txt opened for writing.
+File TA_copyright_holders.txt already exists. It will be overwritten.
+Log file TA_copyright_holders.txt opened for writing.
+Log file copyrighter-20231113-143953.log opened for writing.
+When no header is found, a header will be added. When an invalid header is found, with copyright held by NXP, the header will be corrected.
+Confirm you want to use the replacement option by typing CORRECT and pressing enter:
+.\_correct_replacement_argument|The replacement option has been revoked. Files will NOT be written to.
+copyrighter v2022.11.17. Starting execution.
+ - files_and_folders = ['C:\\Projects\\voicespot_release']
+ - extract_compressed = TA
+ - output = {'TA_warnings.txt': ['WARNING', 'ERROR'], 'TA_lists.txt': ['LISTS', 'SUMMARIES'], 'TA_licenses.txt': ['LICENSE'], 'TA_copyright_holders.txt': ['COPYRIGHT_HOLDER'], 'stdout': ['FULL'], 'new': ['FULL']}
+ - source_control = none
+--------------------------------------------------------------------------------
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\low_power_voice_common.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\low_power_voice_common.h|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_common.h|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_common.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_voiceseeker_voicespot.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_vit_lpvad.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\voice_spot_demo\main.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\voice_spot_demo\cm33\main_cm33.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\voice_spot_demo\dsp\main_dsp.c|Warning redundant text
+--------------------------------------------------------------------------------
+Binary: 12 files.
+--------------------------------------------------------------------------------
+Doc: 2 files.
+--------------------------------------------------------------------------------
+Generated: 0
+--------------------------------------------------------------------------------
+3 different licences detected.
+external unknown: 65 files.
+NXP proprietary: 163 files.
+NXP BSD-3-Clause: 9 files.
+--------------------------------------------------------------------------------
+2 different copyright holders detected.
+none: 65 files.
+NXP: 172 files.
+--------------------------------------------------------------------------------
+172 files checked.
+NXP copyright: 172 files.
+External copyright: 0 files.
+9 warnings found.
+9x Warning Redundant Text.
+Script ran for 8 seconds.

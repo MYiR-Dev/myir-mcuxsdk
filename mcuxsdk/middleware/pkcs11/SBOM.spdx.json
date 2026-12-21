@@ -1,0 +1,65 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2025-12-01T11:57:09Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.26"
+  },
+  "name": "pkcs11-v25.12.00",
+  "dataLicense": "CC0-1.0",
+  "hasExtractedLicensingInfos": [
+    {
+      "licenseId": "LicenseRef-e121ad44-e488-4a93-8203-589ba273e857",
+      "extractedText": "NONE",
+      "name": "OASIS Standards License"
+    }
+  ],
+  "documentNamespace": "https://nxp.com/spdx/2a798539-0291-4a66-b431-20ff0431d3ac",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-2a798539-0291-4a66-b431-20ff0431d3ac",
+      "name": "pkcs11",
+      "versionInfo": "v25.12.00",
+      "licenseConcluded": "(BSD-3-Clause)",
+      "licenseDeclared": "(BSD-3-Clause)",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-a72f87ac-8e82-448a-9300-139a8ff8dc1b",
+      "name": "oasis-tcs/pkcs11",
+      "versionInfo": "2-40-errata-1",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "LicenseRef-e121ad44-e488-4a93-8203-589ba273e857",
+      "downloadLocation": "https://github.com/amazon-freertos/pkcs11/archive/refs/heads/v2.40_errata01.zip",
+      "originator": "Organization: OASIS Open",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/amazon-freertos/pkcs11@v2.40_errata01",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-2a798539-0291-4a66-b431-20ff0431d3ac"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-2a798539-0291-4a66-b431-20ff0431d3ac",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-a72f87ac-8e82-448a-9300-139a8ff8dc1b"
+    }
+  ]
+}

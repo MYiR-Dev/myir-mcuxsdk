@@ -1,0 +1,35 @@
+NXP Software Content Register
+
+Release - VoiceSpot_v0.24.1
+
+Outgoing License: LA_OPT_NXP_Software_License v63 May 2025 - No distribution granted - Section 2.2 applies. See NXP Voice Software in appendix.
+License File:     LICENSE.txt
+
+Release tag: v0.24.1
+
+--------------------------------------------
+
+Package:                    libvoicespot
+Version:                    0.24.1
+Outgoing License:           LA_OPT_NXP_Software_License v63 May 2025 - No distribution granted - Section 2.2 applies. See NXP Voice Software in appendix.
+License File:               ./LICENSE.txt
+Package Category:           library
+Type of Content:            binary and headers
+Description and comments:   Wakeword engine
+Release Location:           ./lib/libvoicespot.a
+Origin:                     NXP (proprietary)
+                            NatureDSP Library (proprietary) - Cadence Design Systems
+
+--------------------------------------------
+
+Name:                       NatureDSP
+Version:                    1.2.0
+Outgoing License:           LA_OPT_NXP_Software_License v63 May 2025 - Appendix A: Cadence Design Systems applies.
+License File:               license.txt
+Package Category:           library
+Type of Content:            object code
+Description:                Digital Signal Processing for Xtensa Fusion F1 Audio Engines
+Release Location:           ./lib/libvoicespot.a
+Origin:                     Cadence Design Systems (Proprietary)
+
+--------------------------------------------

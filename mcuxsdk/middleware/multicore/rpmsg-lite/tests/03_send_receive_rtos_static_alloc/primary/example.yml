@@ -1,0 +1,13 @@
+test_03_send_receive_rtos_static_alloc_primary_core:
+  use_sysbuild: true
+  section-type: application
+  contents:
+    meta_path: middleware/multicore/rpmsg-lite/tests/03_send_receive_rtos_static_alloc/primary
+    project-root-path: boards/${board}/middleware/multicore/rpmsg-lite/tests/03_send_receive_rtos_static_alloc/${multicore_foldername}
+    document:
+      name: test_03_send_receive_rtos_static_alloc_primary_core
+      category: multicore_tests
+      brief: 03_send_receive_rtos_static_alloc test suite - FreeRTOS/ThreadX/XOS-based
+        project, covering static allocation - check multiple rpmsg initialization
+        and de-initialization - check created default channel and state - check callbacks
+  boards: {}

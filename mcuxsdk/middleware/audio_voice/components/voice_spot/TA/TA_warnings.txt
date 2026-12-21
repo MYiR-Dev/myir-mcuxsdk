@@ -1,0 +1,10 @@
+.\_correct_replacement_argument|The replacement option has been revoked. Files will NOT be written to.
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\low_power_voice_common.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\low_power_voice_common.h|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_common.h|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_common.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_voiceseeker_voicespot.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\low_power_voice_common\voice_engine_vit_lpvad.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\voice_spot_demo\main.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\voice_spot_demo\cm33\main_cm33.c|Warning redundant text
+C:\Projects\voicespot_release\sdk_examples\voice_spot_demo\dsp\main_dsp.c|Warning redundant text

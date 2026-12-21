@@ -1,0 +1,19 @@
+Binary: C:\Projects\voicespot_release\ARM_CortexA7\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\ARM_CortexM33\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\ARM_CortexM4\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\ARM_CortexM7\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\iMX8M_CortexA53\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\iMX8ULP_FusionF1\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\iMX8_CortexA35\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\iMX9_CortexA55\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\models\NXP\version_1\HeyNXP_en-US_1.bin
+Binary: C:\Projects\voicespot_release\models\NXP\version_1\HeyNXP_en-US_1_params.bin
+Binary: C:\Projects\voicespot_release\RT595_FusionF1\lib\libvoicespot.a
+Binary: C:\Projects\voicespot_release\RT685_HiFi4\lib\libvoicespot.a
+Doc: C:\Projects\voicespot_release\Doc\VSAPIDUG.pdf (author:NXP Semiconductors)
+Doc: C:\Projects\voicespot_release\models\NXP\version_1\HeyNXP_en-US_1_internal_test_results.ods
+external unknown: 65 files.
+NXP proprietary: 163 files.
+NXP BSD-3-Clause: 9 files.
+none: 65 files.
+NXP: 172 files.

@@ -1,0 +1,12 @@
+test_04_ping_pong_secondary_core:
+  skip_build: true
+  section-type: application
+  contents:
+    project-root-path: boards/${board}/middleware/multicore/rpmsg-lite/tests/04_ping_pong/${multicore_foldername}/
+    document:
+      name: test_04_ping_pong_secondary_core
+      category: multicore_tests
+      brief: 04_ping_pong test suite - baremetal project, static allocation used (#define
+        RL_USE_STATIC_API (1) in rpmsg_config.h) - test ping pong functionality -
+        test name service announcement functionality
+  boards: {}

@@ -1,0 +1,22 @@
+#
+# Copyright 2025 NXP
+#
+# SPDX-License-Identifier: BSD-3-Clause
+
+config dsp_board
+    string
+    default "$(board)"
+
+config dsp_toolchain
+    string
+    default "xtensa"
+
+config secondary_board
+    string
+    default "$(board)"
+
+config secondary_toolchain
+    string
+    default "$(toolchain)"
+
+source "${SdkRootDirPath}/examples/_boards/${board}/Kconfig.sysbuild"

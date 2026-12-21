@@ -1,0 +1,15 @@
+test_01_rpmsg_init_secondary_core:
+  skip_build: true
+  section-type: application
+  contents:
+    meta_path: middleware/multicore/rpmsg-lite/tests/01_rpmsg_init/secondary
+    project-root-path: boards/${board}/middleware/multicore/rpmsg-lite/tests/01_rpmsg_init/${multicore_foldername}/
+    document:
+      name: test_01_rpmsg_init_secondary_core
+      category: multicore_tests
+      brief: '01_rpmsg_init test suite - baremetal project, static allocation used
+        (#define RL_USE_STATIC_API (1) in rpmsg_config.h)
+
+        - check multiple rpmsg initialization and de-initialization - check created
+        default channel and state - check callbacks'
+  boards: {}

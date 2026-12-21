@@ -1,0 +1,47 @@
+Log file TA_warnings.txt opened for writing.
+Log file TA_lists.txt opened for writing.
+Log file TA_licenses.txt opened for writing.
+Log file TA_copyright_holders.txt opened for writing.
+Log file copyrighter-20230313-140709.log opened for writing.
+When no header is found, a header will be added. When an invalid header is found, with copyright held by NXP, the header will be corrected.
+Confirm you want to use the replacement option by typing CORRECT and pressing enter:
+.\_correct_replacement_argument|The replacement option has been revoked. Files will NOT be written to.
+copyrighter v2022.11.17. Starting execution.
+ - files_and_folders = ['C:\\Projects\\voicespot_release\\ARM_CortexM4', 'C:\\Projects\\voicespot_release\\ARM_CortexM7', 'C:\\Projects\\voicespot_release\\ARM_CortexM33', 'C:\\Projects\\voicespot_release\\iMX8M_CortexA53', 'C:\\Projects\\voicespot_release\\iMX93_CortexA55']
+ - extract_compressed = TA
+ - output = {'TA_warnings.txt': ['WARNING', 'ERROR'], 'TA_lists.txt': ['LISTS', 'SUMMARIES'], 'TA_licenses.txt': ['LICENSE'], 'TA_copyright_holders.txt': ['COPYRIGHT_HOLDER'], 'stdout': ['FULL'], 'new': ['FULL']}
+ - source_control = none
+--------------------------------------------------------------------------------
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+To check the history of files, no version control system is used.
+Using get_all to find files to check.
+Checking all files
+--------------------------------------------------------------------------------
+Binary: 5 files.
+--------------------------------------------------------------------------------
+Generated: 0
+--------------------------------------------------------------------------------
+2 different licences detected.
+external unknown: 17 files.
+NXP proprietary: 40 files.
+--------------------------------------------------------------------------------
+2 different copyright holders detected.
+none: 17 files.
+NXP: 40 files.
+--------------------------------------------------------------------------------
+40 files checked.
+NXP copyright: 40 files.
+External copyright: 0 files.
+0 warnings found.
+Script ran for 8 seconds.

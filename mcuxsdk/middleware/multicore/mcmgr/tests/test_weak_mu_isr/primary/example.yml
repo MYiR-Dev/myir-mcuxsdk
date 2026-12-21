@@ -1,0 +1,12 @@
+test_weak_mu_isr_primary_core:
+  use_sysbuild: true
+  section-type: application
+  contents:
+    meta_path: middleware/multicore/mcmgr/tests/test_weak_mu_isr/primary
+    project-root-path: boards/${board}/middleware/multicore/mcmgr/tests/test_weak_mu_isr/${multicore_foldername}/
+    document:
+      name: test_weak_mu_isr_primary_core
+      category: multicore_tests
+      brief: test_weak_mu_isr test suite - test_init_success - test_start_register_trigger
+        - test_weak_mu_isr
+  boards: {}

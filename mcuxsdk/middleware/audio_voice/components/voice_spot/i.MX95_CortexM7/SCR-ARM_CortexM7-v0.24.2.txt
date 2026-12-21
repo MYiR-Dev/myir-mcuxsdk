@@ -1,0 +1,35 @@
+NXP Software Content Register
+
+Release - VoiceSpot_v0.24.2
+
+Outgoing License: LA_OPT_NXP_Software_License v63 May 2025 - No distribution granted - Section 2.2 applies. See NXP Voice Software in appendix.
+License File:     LICENSE.txt
+
+Release tag: v0.24.2
+
+--------------------------------------------
+
+Package:                    libvoicespot.a
+Version:                    0.24.2
+Outgoing License:           LA_OPT_NXP_Software_License v63 May 2025 - No distribution granted - Section 2.2 applies. See NXP Voice Software in appendix.
+License File:               ./LICENSE.txt
+Package Category:           library
+Type of Content:            binary and headers
+Description and comments:   Wakeword engine
+Release Location:           ./lib/libvoicespot.a
+Origin:                     NXP (proprietary)
+                            CMSIS_5 - https://github.com/ARM-software/CMSIS_5 (Apache-2.0)
+
+--------------------------------------------
+
+Package:                    ARM CMSIS
+Version:                    5.0.3
+Outgoing License:           Apache v2.0
+License File:               /licenses/Apache-CMSIS.txt
+Package Category:           library
+Type of Content:            object code
+Description and comments:   Used for ARM Cortex-M accelerated math.
+Release Location:           ./lib/libvoicespot.a
+Origin:                     https://github.com/ARM-software/CMSIS_5
+
+--------------------------------------------

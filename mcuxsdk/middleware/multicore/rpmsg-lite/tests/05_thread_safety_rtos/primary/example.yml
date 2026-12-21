@@ -1,0 +1,12 @@
+test_05_thread_safety_rtos_primary_core:
+  use_sysbuild: true
+  section-type: application
+  contents:
+    meta_path: middleware/multicore/rpmsg-lite/tests/05_thread_safety_rtos/primary
+    project-root-path: boards/${board}/middleware/multicore/rpmsg-lite/tests/05_thread_safety_rtos/${multicore_foldername}
+    document:
+      name: test_05_thread_safety_rtos_primary_core
+      category: multicore_tests
+      brief: 05_thread_safety_rtos test suite - FreeRTOS/ThreadX/XOS-based project,
+        covering dynamic allocation - Thread safety testing
+  boards: {}

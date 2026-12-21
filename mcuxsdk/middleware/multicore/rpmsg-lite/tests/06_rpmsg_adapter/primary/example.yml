@@ -1,0 +1,33 @@
+test_06_rpmsg_adapter_primary_core:
+  use_sysbuild: true
+  section-type: application
+  contents:
+    meta_path: middleware/multicore/rpmsg-lite/tests/06_rpmsg_adapter/primary
+    project-root-path: boards/${board}/middleware/multicore/rpmsg-lite/tests/06_rpmsg_adapter/${multicore_foldername}
+    document:
+      name: test_06_rpmsg_adapter_primary_core
+      category: multicore_tests
+      brief: '06_rpmsg_adapter test suite
+
+        - baremetal project, static allocation used (#define RL_USE_STATIC_API (1)
+        in rpmsg_config.h)
+
+
+        - tests fsl_adapter_rpmsg HAL component (HAL_RPMSG_SELECT_ROLE=0, master/primary)
+
+        - tc_1: HAL_RpmsgMcmgrInit / HAL_RpmsgInit / HAL_RpmsgDeinit lifecycle
+
+        - tc_2: HAL_RpmsgSend / HAL_RpmsgSendTimeout bidirectional data transfer
+
+        - tc_3: HAL_RpmsgAllocTxBuffer / HAL_RpmsgNoCopySend zero-copy path
+
+        - tc_4: HAL_RpmsgInstallRxCallback replacement
+
+        - tc_5: HAL_RpmsgEnterLowpower / HAL_RpmsgExitLowpower stub coverage
+
+        - tc_6: MCMGR_RegisterEvent-before-Init regression test
+
+        - tc_7: multiple endpoints (up to MAX_EP_COUNT)
+
+        '
+  boards: {}
