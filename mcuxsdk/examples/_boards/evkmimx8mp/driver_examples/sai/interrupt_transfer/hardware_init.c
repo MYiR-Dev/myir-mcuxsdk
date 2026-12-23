@@ -58,8 +58,9 @@ void BOARD_InitHardware(void)
     CLOCK_SetRootMux(kCLOCK_RootI2c3, kCLOCK_I2cRootmuxSysPll1Div5); /* Set I2C source to SysPLL1 Div5 160MHZ */
     CLOCK_SetRootDivider(kCLOCK_RootI2c3, 1U, 10U);                  /* Set root clock to 160MHZ / 10 = 16MHZ */
 
-    /* SAI bit clock source */
+    /* Route the SAI3 root through MCLK1 for the transmit bit clock. */
     AUDIOMIX_AttachClk(AUDIOMIX, kAUDIOMIX_Attach_SAI3_MCLK1_To_SAI3_ROOT);
+    CLOCK_EnableClock(kCLOCK_Sai3_Mclk1);
 }
 
 static void i2c_release_bus_delay(void)
