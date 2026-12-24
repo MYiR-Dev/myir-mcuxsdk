@@ -1,0 +1,11 @@
+/* SPDX-License-Identifier: BSD-3-Clause */
+
+.section .playback_pcm,"a",%progbits
+.balign 4
+.global playback_pcm_start
+.global playback_pcm_end
+playback_pcm_start:
+.incbin "@pcm@"
+playback_pcm_end:
+
+.section .note.GNU-stack,"",%progbits

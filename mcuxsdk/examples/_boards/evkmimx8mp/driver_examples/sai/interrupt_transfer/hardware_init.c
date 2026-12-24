@@ -17,6 +17,10 @@
 #include "fsl_sai.h"
 /*${header:end}*/
 
+#ifndef BOARD_SAI3_MCLK_HZ
+#define BOARD_SAI3_MCLK_HZ 24576000U
+#endif
+
 /*${variable:start}*/
 wm8960_config_t wm8960Config = {
     .i2cConfig = {.codecI2CInstance = BOARD_CODEC_I2C_INSTANCE, .codecI2CSourceClock = BOARD_CODEC_I2C_CLOCK_FREQ},
@@ -25,7 +29,7 @@ wm8960_config_t wm8960Config = {
     .playSource       = kWM8960_PlaySourceDAC,
     .slaveAddress     = WM8960_I2C_ADDR,
     .bus              = kWM8960_BusI2S,
-    .format           = {.mclk_HZ    = 24576000U,
+    .format           = {.mclk_HZ    = BOARD_SAI3_MCLK_HZ,
                          .sampleRate = kWM8960_AudioSampleRate48KHz,
                          .bitWidth   = kWM8960_AudioBitWidth16bit},
     .master_slave     = false,
@@ -53,8 +57,9 @@ void BOARD_InitHardware(void)
     BOARD_I2C_ConfigurePins();
     BOARD_InitDebugConsole();
 
-    CLOCK_SetRootMux(kCLOCK_RootSai3, kCLOCK_SaiRootmuxAudioPll1); /* Set SAI source to AUDIO PLL1 393216000HZ*/
-    CLOCK_SetRootDivider(kCLOCK_RootSai3, 1U, 16U);                /* Set root clock to 393216000HZ / 16 = 24.576MHz */
+    /* Audio PLL1 runs at 393.216 MHz. */
+    CLOCK_SetRootMux(kCLOCK_RootSai3, kCLOCK_SaiRootmuxAudioPll1);
+    CLOCK_SetRootDivider(kCLOCK_RootSai3, 1U, 393216000U / BOARD_SAI3_MCLK_HZ);
     CLOCK_SetRootMux(kCLOCK_RootI2c3, kCLOCK_I2cRootmuxSysPll1Div5); /* Set I2C source to SysPLL1 Div5 160MHZ */
     CLOCK_SetRootDivider(kCLOCK_RootI2c3, 1U, 10U);                  /* Set root clock to 160MHZ / 10 = 16MHZ */
 
