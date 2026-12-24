@@ -1,0 +1,14 @@
+cmake_minimum_required(VERSION 3.22.0)
+include(${SdkRootDirPath}/cmake/extension/mcux.cmake)
+project(i2c_wm8960_probe LANGUAGES C CXX ASM
+    PROJECT_BOARD_PORT_PATH ${board_root}/${board}/driver_examples/sai/interrupt_transfer)
+include(${SdkRootDirPath}/CMakeLists.txt)
+mcux_add_source(
+    BASE_PATH ${SdkRootDirPath}
+    SOURCES examples/driver_examples/i2c/wm8960_probe/i2c_wm8960_probe.c
+            middleware/multicore/remoteproc/empty_rsc_table.c)
+mcux_add_include(
+    BASE_PATH ${SdkRootDirPath}
+    INCLUDES ${board_root}/${board}/driver_examples/sai/interrupt_transfer)
+include(${SdkRootDirPath}/examples/_boards/${board}/driver_examples/sai/interrupt_transfer/reconfig.cmake OPTIONAL)
+mcux_convert_binary(BINARY ${APPLICATION_BINARY_DIR}/${MCUX_SDK_PROJECT_NAME}.bin)
