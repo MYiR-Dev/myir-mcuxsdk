@@ -23,6 +23,8 @@ void BOARD_InitHardware(void)
 
     BOARD_InitBootPins();
     BOARD_BootClockRUN();
+    /* DMA3 does not enable the AudioMix eDMA clock on i.MX8MP. */
+    CLOCK_EnableClock(kCLOCK_Edma);
     BOARD_InitDebugConsole();
 }
 /*${function:end}*/
