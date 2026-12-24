@@ -53,3 +53,38 @@ The baseline is 65 debug and 15 ddr_debug builds, each with a nonempty
 BIN and ELF. This counts configurations, not distinct applications.
 See the [NXP CLI guide](https://docs.mcuxpresso.nxp.com/mcuxsdk/latest/gsd/run_project.html)
 and [audio notes](mcuxsdk/examples/_boards/evkmimx8mp/demo_apps/sai_low_power_audio/example_board_readme.md).
+
+## Build the peripheral regression set
+
+The peripheral test script builds 17 SDK examples for `evkmimx8mp`, checks
+for a non-empty ELF and BIN per example, and writes `report.tsv` and
+`build/<project>/build.log`. I2C covers both master and slave firmware in
+polling and interrupt modes. ECSPI and FlexCAN use internal loopback
+examples. SDMA covers both a single memory copy and a scatter-gather
+chain. The AudioMix eDMA test uses the SDK's `dma3/memory_to_memory`
+project because the i.MX8MP M7 SDK selects the DMA3 driver. SAI, I2C
+board-to-board, and ENET need hardware checks for wiring and Linux
+resource ownership.
+
+```bash
+source env-jx8mp.sh
+out=$(mktemp -d "$HOME/bsp/jx8mp-peripherals.XXXXXX")
+python3 test-jx8mp-peripherals.py "$out"
+```
+
+Use `--only gpio_led gpt_timer uart_polling` to run a subset. Each run
+uses a new or empty output directory.
+
+After starting the RPMSG echo firmware and creating `/dev/ttyRPMSG30`,
+add the board-side echo check. Configure non-interactive SSH access from
+the machine running the script.
+
+```bash
+rpmsg_out=$(mktemp -d "$HOME/bsp/jx8mp-rpmsg.XXXXXX")
+python3 test-jx8mp-peripherals.py "$rpmsg_out" --only uart_polling --rpmsg-host 192.168.40.240
+```
+
+The RPMSG check sends a payload and requires an identical echo on the
+same TTY file descriptor before recording `PASS`. The default remote
+user is `root`. Use `--rpmsg-user` and `--rpmsg-device` to override the
+remote user and device node.
